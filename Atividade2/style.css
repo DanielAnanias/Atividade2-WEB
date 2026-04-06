@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(62, 14, 104);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li{
+    list-style: none;
+    display: flex;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover{
+    color: rgb(0, 60, 255);
+}
+
+.introducao{
+    padding: 20px;
+}
+
+body{
+    
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+}
+
+menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+
+}
+
+menu li{
+    margin: 0 15px;
+}
+
+menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+menu a:hover{
+    color: white;
+}
+
+section{
+    padding: 40px;
+}
+
+img{
+    border-radius: 10px;
+}
+
+.quemSouEu{
+    list-style-type: square;
+    margin: 10px 0 20px 20px;
+}
+
+.projetos{
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.linguagens{
+    list-style-type: square;
+    margin: 10px 0 20px 20px;
+}
+
+.estrutura{
+    list-style-type: outside;
+    margin-left: 0;
+    padding-left: 30px;
+}
+
+.estrutura li{
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+p{
+    margin-bottom: 20px;
+}
+
+li{
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+dl{
+    margin-top: 20px;
+    /* text-align: center; */
+    font-weight: bold;
+}
+
+dt{
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd{
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+ 
